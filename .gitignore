@@ -3,3 +3,4 @@ cookies.txt
 *.zip
 build/*
 dist/*
+.venv/*
