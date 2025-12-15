@@ -1,0 +1,5 @@
+*.csv
+cookies.txt
+*.zip
+build/*
+dist/*
